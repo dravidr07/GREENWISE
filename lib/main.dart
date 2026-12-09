@@ -5,7 +5,7 @@ import 'features/cooling_planner/cooling_planner_page.dart';
 import 'features/impact_monitoring/impact_monitoring_page.dart';
 import 'features/community/community_page.dart';
 import 'features/authority/authority_dashboard_page.dart';
-import 'features/waste_management/waste_management_page_fixed.dart';
+import 'features/waste_management/waste_management_page.dart';
 import 'features/voice_assistant/voice_assistant_page.dart';
 import 'features/household_waste/household_waste_page.dart';
 import 'features/agriculture/ai_crop_disease_page.dart';
@@ -48,9 +48,8 @@ class GreenWiseApp extends StatelessWidget {
         '/heat-map': (context) => const HeatMapPage(),
         '/tree-planner': (context) => const TreePlannerPage(),
         '/reports': (context) => const ReportsPage(),
-        '/waste-management': (context) => const WasteManagementPage(),
-
-        '/waste-management-villager': (context) => const WasteManagementPage(),
+'/waste-management': (context) => WasteManagementPage(),
+'/waste-management-villager': (context) => WasteManagementPage(),
         '/household-waste-villager': (context) => const HouseholdWastePage(),
 
         '/household-waste-panchayat': (context) => const HouseholdWastePage(),
