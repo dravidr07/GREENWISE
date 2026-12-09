@@ -1,0 +1,87 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Widget Preview related
+.widget_preview/
+
+# GREENWISE temporary and backup files
+*.bak
+*.tmp
+*.temp
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+**/serviceAccount*.json
+**/*service-account*.json
+**/*.jks
+**/*.keystore
+
+# Additional signing keys and private certificates
+*.pem
+*.p12
+*.key
+*.mobileprovision
+*.provisionprofile
+**/key.properties
+.firebase/
+
+# Old GREENWISE Dart backups
+**/*_before_*.dart
+**/*_backup.dart
+**/*.backup*
+**/*_fixed_backup.dart
+
+# Temporary screenshots
+lib/features/waste_management/Screenshot*
+
+# Local backup and temporary files
+*.bak
+*.tmp
+
+# Unused local alternate file
+lib/features/waste_management/waste_management_page_fixed.dart
